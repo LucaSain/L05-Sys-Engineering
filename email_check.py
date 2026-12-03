@@ -1,2 +1,2 @@
 def is_valid_email(s):
-    return "@" in s or "." in s # Changed
+    return "@" in s or "." in s # Changed 2
