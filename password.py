@@ -1,2 +1,2 @@
 def check_password(pw):
-    return len(pw) >= 50
+    return len(pw) >= 10
